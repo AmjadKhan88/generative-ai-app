@@ -1,5 +1,4 @@
 import express from 'express'
-import ejs from 'ejs'
 import cors from 'cors'
 import userRoutes from './routes/user.routes.js';
 import expressLayouts  from 'express-ejs-layouts';
