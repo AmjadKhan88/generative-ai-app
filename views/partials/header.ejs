@@ -1,0 +1,116 @@
+
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <!-- Logo Section -->
+            <div class="logo-section">
+                <a href="#" class="logo-link">
+                    <div class="logo-icon">
+                        <i class="fas fa-robot"></i>
+                        <div class="logo-sparkle">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">BlogForge</span>
+                        <span class="logo-subtitle">AI</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="nav-links">
+                <a href="/" class="nav-link <%= path === '/' ? 'active' : '' %>">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="/generate" class="nav-link <%= path === '/generate' ? 'active' : '' %>">
+                    <i class="fas fa-bolt"></i>
+                    <span>Generate</span>
+                </a>
+                <a href="#templates" class="nav-link">
+                    <i class="fas fa-palette"></i>
+                    <span>Templates</span>
+                </a>
+                <a href="#pricing" class="nav-link">
+                    <i class="fas fa-crown"></i>
+                    <span>Pricing</span>
+                </a>
+                <a href="#blog" class="nav-link">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Blog</span>
+                </a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="nav-actions">
+                <button class="btn-search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="btn-theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <div class="divider-vertical"></div>
+                <button class="btn-sign-in">
+                    <i class="fas fa-user"></i>
+                    <span>Sign In</span>
+                </button>
+                <button class="btn-generate">
+                    <i class="fas fa-wand-magic-sparkles"></i>
+                    <span>Generate Now</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="/" class="mobile-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#features" class="mobile-link">
+                    <i class="fas fa-bolt"></i>
+                    <span>Features</span>
+                </a>
+                <a href="#templates" class="mobile-link">
+                    <i class="fas fa-palette"></i>
+                    <span>Templates</span>
+                </a>
+                <a href="#pricing" class="mobile-link">
+                    <i class="fas fa-crown"></i>
+                    <span>Pricing</span>
+                </a>
+                <a href="#blog" class="mobile-link">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Blog</span>
+                </a>
+                <div class="mobile-divider"></div>
+                <button class="btn-sign-in mobile-full-width">
+                    <i class="fas fa-user"></i>
+                    <span>Sign In</span>
+                </button>
+                <button class="btn-generate mobile-full-width">
+                    <i class="fas fa-wand-magic-sparkles"></i>
+                    <span>Generate Now</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </nav>
+
+
+
+    
